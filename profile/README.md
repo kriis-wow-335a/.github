@@ -10,7 +10,7 @@ every mirror links to its upstream (fork parent or the repo's homepage).
 - Mirrors are synced from upstream daily. Nothing is changed. Bugs and requests go to the upstream author.
 - **Starter pack** (installed by the Kriis server's sync): marked ★.
 
-## Add-ons (92)
+## Add-ons (94)
 
 | Repo | Upstream | |
 |---|---|---|
@@ -39,8 +39,9 @@ every mirror links to its upstream (fork parent or the repo's homepage).
 | [addon-dominos](https://github.com/kriis-wow-335a/addon-dominos) | [github.com/bkader/Dominos](https://github.com/bkader/Dominos) | fork  |
 | [addon-dragonui](https://github.com/kriis-wow-335a/addon-dragonui) | [github.com/NeticSoul/DragonUI](https://github.com/NeticSoul/DragonUI) | fork  |
 | [addon-dressme](https://github.com/kriis-wow-335a/addon-dressme) | [github.com/GetLocalPlayer/DressMe](https://github.com/GetLocalPlayer/DressMe) | fork  |
+| [addon-dungeon-clear](https://github.com/kriis-wow-335a/addon-dungeon-clear) | [github.com/jrad7/mod-dungeon-clear-addon](https://github.com/jrad7/mod-dungeon-clear-addon) | fork ★ |
 | [addon-eclipsebar](https://github.com/kriis-wow-335a/addon-eclipsebar) | [github.com/bkader/EclipseBar-WotLK](https://github.com/bkader/EclipseBar-WotLK) | fork  |
-| [addon-elvui](https://github.com/kriis-wow-335a/addon-elvui) | [github.com/ElvUI-WotLK/ElvUI](https://github.com/ElvUI-WotLK/ElvUI) | fork  |
+| [addon-elvui](https://github.com/kriis-wow-335a/addon-elvui) | [github.com/ElvUI-WotLK/ElvUI](https://github.com/ElvUI-WotLK/ElvUI) | fork ★ |
 | [addon-emblem-of-gold](https://github.com/kriis-wow-335a/addon-emblem-of-gold) | [github.com/Stradios/Emblem-of-Gold](https://github.com/Stradios/Emblem-of-Gold) | fork  |
 | [addon-equipence](https://github.com/kriis-wow-335a/addon-equipence) | [github.com/s0h2x/Equipence](https://github.com/s0h2x/Equipence) | fork  |
 | [addon-gearscorelite](https://github.com/kriis-wow-335a/addon-gearscorelite) | [github.com/Barsoomx/GearScoreLite](https://github.com/Barsoomx/GearScoreLite) | fork  |
@@ -101,6 +102,7 @@ every mirror links to its upstream (fork parent or the repo's homepage).
 | [addon-unifiedprofilemanager](https://github.com/kriis-wow-335a/addon-unifiedprofilemanager) | [github.com/NoM0Re/UnifiedProfileManager-WotLK](https://github.com/NoM0Re/UnifiedProfileManager-WotLK) | fork  |
 | [addon-vd-skip](https://github.com/kriis-wow-335a/addon-vd-skip) | [github.com/Stradios/Vd-skip](https://github.com/Stradios/Vd-skip) | fork  |
 | [addon-weakauras](https://github.com/kriis-wow-335a/addon-weakauras) | [github.com/NoM0Re/WeakAuras-WotLK](https://github.com/NoM0Re/WeakAuras-WotLK) | fork  |
+| [addon-weakauras-bunny67](https://github.com/kriis-wow-335a/addon-weakauras-bunny67) | [github.com/Bunny67/WeakAuras-WotLK](https://github.com/Bunny67/WeakAuras-WotLK) | fork ★ |
 | [addon-whatstraining](https://github.com/kriis-wow-335a/addon-whatstraining) | [github.com/anhility/WhatsTraining_WotLK](https://github.com/anhility/WhatsTraining_WotLK) | fork  |
 | [addon-xct-plus](https://github.com/kriis-wow-335a/addon-xct-plus) | [github.com/hypopheria2k/xCT_Plus_wotlk](https://github.com/hypopheria2k/xCT_Plus_wotlk) | fork  |
 | [addon-zygorguidesremaster](https://github.com/kriis-wow-335a/addon-zygorguidesremaster) | [github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK](https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK) | fork  |
